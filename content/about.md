@@ -27,7 +27,7 @@ backend developer at **[deskbookers](https://www.deskbookers.com/)**, amsterdam 
 fullstack developer at **[lambda3](https://www.lambda3.com.br/)** (2018-2019)  
 software engineer at **[nubank](https://www.nubank.com.br/)** (2019-2021)  
 software engineer at **[180s](https://www.180s.com.br/)** (2021-2022)  
-**software engineer (cryptography & identity) at [nubank](https://www.nubank.com.br/)** (2022-now): built the in-house IAM system, an access request platform on top of it, and a new authn protocol based on macaroons, now rolling out to the full customer base.  
+**software engineer (cryptography & identity) at [nubank](https://www.nubank.com.br/)** (2022-now)  
 
 ### projects
 * **[stabilis](https://rafael.delboni.cc/stabilis/)**  static site generator written in zig, markdown in, static HTML out, no backend  _[source](https://github.com/rafaeldelboni/stabilis)_  

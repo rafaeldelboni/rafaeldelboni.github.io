@@ -14,7 +14,7 @@ Brazilian, GMT-3, remote-first, São Paulo, Brazil
 
 **SUMMARY**
 
-Backend engineer with 18+ years of experience. For the last 5 years I have been working with identity, authorization and cryptography at Nubank (100+ million customers). I built an IAM system in-house, an access request platform on top of it, and a new authentication protocol based on macaroons, now being rolled out to the full customer base with zero downtime. Comfortable with distributed microservices, event streaming and infrastructure as code. Several years working fully remote (Nubank, 180s), plus one year working on-site abroad in Amsterdam (2017-2018).
+Full-Stack engineer with 18+ years of experience. For the last 5 years I have been working with identity, authorization and cryptography at Nubank (100+ million customers). I built an IAM system in-house, an access request platform on top of it, and a new authentication protocol based on macaroons, now being rolled out to the full customer base with zero downtime. Comfortable with distributed microservices, event streaming and infrastructure as code. Several years working fully remote (Nubank, 180s), plus one year working on-site abroad in Amsterdam (2017-2018).
 
 **HIGHLIGHTS**
 
